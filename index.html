@@ -936,7 +936,7 @@ audio{accent-color:#1A1A1A}
           <img class="home-cycle-media active" src="media/JanMar Agency Site Redesign/JanMar Project Cover.webp" alt="UX/UI & Game Design" decoding="async">
           <img class="home-cycle-media" data-src="media/DiscoType!/Title card png.webp" alt="" decoding="async">
           <img class="home-cycle-media" data-src="media/Oracle/Homepage Title Graphic.webp" alt="" decoding="async">
-          <img class="home-cycle-media" data-src="media/Featherform/Featherform Title Screen Hero.webp" alt="" decoding="async">
+          <img class="home-cycle-media" data-src="media/NovaBlast/NovaBlast TitleCard.webp" alt="" decoding="async">
           <img class="home-cycle-media" data-src="media/Stellar Exploration - A Scale of Our Universe/Title Screen.webp" alt="" style="transform:scale(1.15)" decoding="async">
           <img class="home-cycle-media" data-src="media/Silent SpellCraft/Title Card.webp" alt="" decoding="async">
           <div class="home-proj-overlay" style="background:#FFC8D8"></div>
@@ -2298,9 +2298,9 @@ audio{accent-color:#1A1A1A}
           <a class="proj-toc-link" onclick="tocScrollTo('nb-logo')">Logo</a>
           <a class="proj-toc-link" onclick="tocScrollTo('nb-character')">Character</a>
           <a class="proj-toc-link" onclick="tocScrollTo('nb-assets')">Assets</a>
-          <a class="proj-toc-link" onclick="tocScrollTo('nb-live')">Play It</a>
           <a class="proj-toc-link" onclick="tocScrollTo('nb-impact')">Key Takeaways</a>
           <a class="proj-toc-link" onclick="tocScrollTo('nb-reflection')">Reflection</a>
+          <a class="proj-toc-link" onclick="tocScrollTo('nb-live')">Play It</a>
           <a class="proj-toc-link" onclick="tocScrollTo('nb-citations')">Citations</a>
         </div>
       </div>
@@ -2364,11 +2364,11 @@ audio{accent-color:#1A1A1A}
         <div class="proj-detail-h2">Bringing Nova to Life</div>
         <p class="proj-detail-p">After rough sketching Nova, I used reference images from my moodboards and the project palette to guide her look. I then refined the sketches in Illustrator into her final character art and sprite for the narrative intro.</p>
         <div class="proj-img-grid proj-img-grid-2" style="margin-top:20px">
-          <div class="smt-lb-thumb" onclick="openLightbox('media/NovaBlast/Progress Photo - Character.webp')">
-            <img loading="lazy" src="media/NovaBlast/Progress Photo - Character.webp" alt="Character design development in Illustrator">
+          <div class="smt-lb-thumb" onclick="openLightbox('media/NovaBlast/Progress Photo - Character.webp')" style="aspect-ratio:1;background:#f4f1f8">
+            <img loading="lazy" src="media/NovaBlast/Progress Photo - Character.webp" alt="Character design development in Illustrator" style="width:100%;height:100%;object-fit:contain">
           </div>
-          <div class="smt-lb-thumb" onclick="openLightbox('media/NovaBlast/Character Sprite Final.webp')">
-            <img loading="lazy" src="media/NovaBlast/Character Sprite Final.webp" alt="Final Nova character sprite">
+          <div class="smt-lb-thumb" onclick="openLightbox('media/NovaBlast/Character Sprite Final.webp')" style="aspect-ratio:1;background:#1a1230">
+            <img loading="lazy" src="media/NovaBlast/Character Sprite Final.webp" alt="Final Nova character sprite" style="width:100%;height:100%;object-fit:cover;object-position:center">
           </div>
         </div>
         <p class="proj-img-caption">Character development and final Nova sprite.</p>
@@ -2392,13 +2392,6 @@ audio{accent-color:#1A1A1A}
           </div>
         </div>
         <p class="proj-img-caption">Original game sprites and additional assets for the expanded game.</p>
-      </div>
-
-      <!-- PLAY IT -->
-      <div class="proj-detail-section" id="nb-live">
-        <div class="proj-detail-section-label">Play It</div>
-        <div class="proj-detail-h2">Try Nova Blast</div>
-        <a href="https://patelans000.github.io/novablast/" target="_blank" rel="noopener" class="proj-pdf-link">Play the updated game in your browser! ↗</a>
       </div>
 
       <!-- KEY TAKEAWAYS -->
@@ -2427,6 +2420,24 @@ audio{accent-color:#1A1A1A}
         <div class="proj-detail-h2">A Foundation to Build On</div>
         <p class="proj-detail-p">The five-day challenge pushed me to plan each project as a step in one pipeline, from ideation and logo through character, assets, and programming. I was proud of how complete the game felt by the end, especially within such a short timeframe, and I enjoyed seeing the pieces come together into something playable.</p>
         <p class="proj-detail-p">For the final portfolio assignment, I had around a week to continue development. The original logo, visual identity, and core assets I had created gave me a solid foundation, so I could focus on adding Salvage Run and its supporting sprites, along with mode and ship selection, instead of starting from scratch.</p>
+      </div>
+
+      <!-- PLAY IT -->
+      <div class="proj-detail-section" id="nb-live">
+        <div class="proj-detail-section-label">Play It</div>
+        <div class="proj-detail-h2">Try Nova Blast</div>
+        <div style="border:1px solid var(--border);overflow:hidden">
+          <div style="background:var(--gray);padding:18px 22px;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;gap:16px">
+            <div>
+              <div style="font-size:10px;font-weight:600;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);margin-bottom:4px">GitHub Pages | Browser Game</div>
+              <div style="font-size:14px;font-weight:600;color:#1A1A1A">Nova Blast</div>
+            </div>
+            <a href="https://patelans000.github.io/novablast/" target="_blank" rel="noopener noreferrer" style="font-size:12px;color:var(--muted);text-decoration:underline;text-underline-offset:2px;white-space:nowrap;transition:color 0.15s" onmouseover="this.style.color='#1A1A1A'" onmouseout="this.style.color='var(--muted)'">Open ↗︎</a>
+          </div>
+          <div style="padding:18px 22px">
+            <p style="font-size:13px;color:#555;line-height:1.7;margin:0">A cyber-candy space shooter. Choose a ship and play the classic arcade mode or Salvage Run, an objective-based mode with a timer and win state.</p>
+          </div>
+        </div>
       </div>
 
       <!-- CITATIONS -->
