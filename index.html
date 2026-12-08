@@ -2263,7 +2263,7 @@ audio{accent-color:#1A1A1A}
   <div class="proj-detail-hero">
     <div class="proj-detail-kicker">UX/UI &amp; Game Design | Branding</div>
     <div class="proj-detail-title">Nova Blast</div>
-    <p class="proj-detail-tagline">A cyber-candy space shooter with an original alien heroine, a pixel-style UI, and two game modes. It started as a one-ship arcade game built in five days, then grew into a multi-mode game for my Solo Studio final.</p>
+    <p class="proj-detail-tagline">A cyber-candy space shooter with an original alien heroine, a pixel-style UI, and two game modes. It started as a one-ship arcade game built in five days, then grew into a multi-mode game for my final Solo Studio assignment.</p>
     <div class="proj-detail-meta-row">
       <div class="proj-detail-meta-item"><div class="proj-detail-meta-label">Course</div><div class="proj-detail-meta-val">AET Solo Studio</div></div>
       <div class="proj-detail-meta-item"><div class="proj-detail-meta-label">Semester</div><div class="proj-detail-meta-val">Fall 2026</div></div>
@@ -7114,7 +7114,7 @@ window.addEventListener('popstate', function(e) {
 });
 
 // Seed the initial history entry - supports clean URLs, 404.html redirect, and legacy #hash links
-(function() {
+document.addEventListener('DOMContentLoaded', function() {
   // Decode GitHub Pages 404 redirect: /?/ux or /?/oracle
   var sp = window.location.search;
   if (sp && sp[1] === '/') {
@@ -7141,7 +7141,7 @@ window.addEventListener('popstate', function(e) {
   } else {
     history.replaceState({type:'page', id:'home'}, '', '/');
   }
-})();
+});
 
 function toggleDTAudio() {
   var video = document.getElementById('dt-hero-video');
