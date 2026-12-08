@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html>
 <head>
 <meta charset="UTF-8">
@@ -487,8 +487,6 @@ audio{accent-color:#1A1A1A}
 .more-projs-all:hover{color:#1A1A1A;border-color:#bbb}
 .more-projs-grid{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--border)}
 .more-proj-item{cursor:pointer;overflow:hidden;border-right:1px solid var(--border);transition:background 0.2s}
-.more-proj-item.mpv-init{opacity:0;transform:scale(0.94) translateY(10px);transition:background 0.2s,opacity 0.45s ease,transform 0.45s ease}
-.more-proj-item.mpv-init.mpv{opacity:1;transform:none}
 .more-proj-item:last-child{border-right:none}
 .more-proj-item:hover{background:var(--gray)}
 .more-proj-item:hover .more-proj-thumb-inner{transform:scale(1.04)}
@@ -7850,18 +7848,6 @@ function renderMoreProjects(slug) {
   wrap.appendChild(grid);
   pageEl.appendChild(wrap);
 
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function(entries) {
-      entries.forEach(function(e) {
-        if (e.isIntersecting) { e.target.classList.add('mpv'); io.unobserve(e.target); }
-      });
-    }, { threshold: 0.1 });
-    grid.querySelectorAll('.more-proj-item').forEach(function(el, i) {
-      el.classList.add('mpv-init');
-      el.style.transitionDelay = (i * 0.08) + 's';
-      io.observe(el);
-    });
-  }
 }
 </script>
 <button class="btt" id="btt-btn" aria-label="Back to top"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 11V3M7 3L3 7M7 3L11 7" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
