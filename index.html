@@ -394,6 +394,18 @@ audio{accent-color:#1A1A1A}
 .smt-arrow-l{left:-15px}
 .smt-arrow-r{right:-15px}
 
+/* -- NOVA BLAST -- */
+#proj-nova-blast .proj-detail-content{max-width:960px;padding:48px 48px;margin:0 auto}
+#proj-nova-blast .proj-detail-content img{width:100%;height:auto;display:block}
+#proj-nova-blast .proj-callout{background:var(--pink)}
+#proj-nova-blast .proj-detail-sidebar::-webkit-scrollbar{display:none}
+#proj-nova-blast .proj-detail-sidebar{-ms-overflow-style:none;scrollbar-width:none}
+.nb-ba{margin:22px 0 30px}
+.nb-ba-label{font-size:11px;font-weight:600;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+@media (max-width:1024px){
+  #proj-nova-blast .proj-detail-content{padding:28px 20px;max-width:none}
+}
+
 /* -- FOOTER -- */
 .site-footer{background:#1A1A1A;color:#888;padding:40px 48px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #333;margin-top:80px}
 .footer-left{font-family:'Sedgwick Ave Display',cursive;font-size:23px;color:#fff;font-weight:400;letter-spacing:0.8px;display:flex;align-items:center;gap:8px;position:relative;top:0.05em}
@@ -1141,6 +1153,10 @@ audio{accent-color:#1A1A1A}
     <div><span class="disc-back" onclick="showPage('home')">← All work</span></div>
   </div>
   <div class="proj-grid proj-grid-3">
+        <div class="proj" onclick="showProject('nova-blast')">
+      <div class="proj-thumb" style="overflow:hidden"><div class="proj-thumb-inner" style="width:100%;height:100%"><img loading="lazy" src="media/NovaBlast/NovaBlast TitleCard.webp" style="width:100%;height:100%;object-fit:cover;display:block" alt="Nova Blast"></div><div class="proj-hover"><div class="proj-hover-text">Game design, branding, character illustration, front-end development</div></div></div>
+      <div class="proj-foot"><span class="proj-name">Nova Blast</span><span class="proj-meta">Fall 2026</span></div>
+    </div>
     <div class="proj" onclick="showProject('janmar-website-redesign')">
       <div class="proj-thumb" style="overflow:hidden"><div class="proj-thumb-inner" style="width:100%;height:100%"><img loading="lazy" src="media/JanMar Agency Site Redesign/JanMar Project Cover.webp" style="width:100%;height:100%;object-fit:cover;display:block" alt="JanMar Agency Website Redesign"></div><div class="proj-hover"><div class="proj-hover-text">Web design, Wix Studio, agency website redesign</div></div></div>
       <div class="proj-foot"><span class="proj-name">JanMar Agency Website Redesign</span><span class="proj-meta">Summer 2026</span></div>
@@ -1191,7 +1207,7 @@ audio{accent-color:#1A1A1A}
       <div class="proj-thumb" style="background:#FFC8D8;padding:24px;box-sizing:border-box">
         <p style="font-size:15px;font-weight:600;color:#1A1A1A;font-style:italic;line-height:1.4;text-align:center;margin:0">And last but not least, this website was designed and developed by yours truly! :)</p>
       </div>
-      <div class="proj-foot"><span class="proj-name">This Portfolio</span><span class="proj-meta">Last updated August 2026</span></div>
+      <div class="proj-foot"><span class="proj-name">This Portfolio</span><span class="proj-meta">Last updated December 2026</span></div>
     </div>
   </div>
 </div>
@@ -2234,7 +2250,201 @@ audio{accent-color:#1A1A1A}
     </div>
   </div>
 </div>
+<!-- NOVA BLAST -->
+<div class="proj-detail-page" id="proj-nova-blast">
+  <div class="proj-detail-nav">
+    <div class="proj-detail-breadcrumb">
+      <span onclick="showPage('ux')">UX/UI & Game Design</span>
+      <span class="sep">&gt;</span>
+      <span style="color:#1A1A1A;font-weight:500">Nova Blast</span>
+    </div>
+    <div><button class="proj-nav-btn" onclick="showPage('ux')">← Back to category</button></div>
+  </div>
+  <div class="proj-detail-hero">
+    <div class="proj-detail-kicker">UX/UI &amp; Game Design | Branding</div>
+    <div class="proj-detail-title">Nova Blast</div>
+    <p class="proj-detail-tagline">A cyber-candy space shooter with an original alien heroine, a pixel-style UI, and two game modes. It started as a one-ship arcade game built in five days, then grew into a multi-mode game for my Solo Studio final.</p>
+    <div class="proj-detail-meta-row">
+      <div class="proj-detail-meta-item"><div class="proj-detail-meta-label">Course</div><div class="proj-detail-meta-val">AET Solo Studio</div></div>
+      <div class="proj-detail-meta-item"><div class="proj-detail-meta-label">Semester</div><div class="proj-detail-meta-val">Fall 2026</div></div>
+      <div class="proj-detail-meta-item"><div class="proj-detail-meta-label">Timeline</div><div class="proj-detail-meta-val">~ 1 week</div></div>
+      <div class="proj-detail-meta-item"><div class="proj-detail-meta-label">Tools</div><div class="proj-detail-meta-val">Illustrator, Miro, VS Code, GitHub Pages, HTML/CSS/JS</div></div>
+      <div class="proj-detail-meta-item"><div class="proj-detail-meta-label">Type</div><div class="proj-detail-meta-val">Game Design, Branding, Illustration</div></div>
+    </div>
+  </div>
+  <div style="position:relative;border-bottom:1px solid var(--border);background:#0d0d0d">
+    <video id="nb-hero-video" autoplay loop muted playsinline preload="auto" poster="media/NovaBlast/NovaBlast TitleCard.webp" style="width:100%;max-height:72vh;object-fit:contain;display:block">
+      <source src="media/NovaBlast/NovaBlast Demo.mp4" type="video/mp4">
+    </video>
+    <div style="position:absolute;bottom:0;left:0;right:0;padding:20px 32px;background:linear-gradient(transparent,rgba(0,0,0,0.75));z-index:2;display:flex;justify-content:space-between;align-items:flex-end">
+      <div style="pointer-events:none">
+        <div style="font-size:10px;color:rgba(255,255,255,0.5);font-weight:600;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:5px">UX/UI &amp; Game Design | Branding</div>
+        <div style="font-size:16px;color:#fff;font-weight:600;font-family:'Outfit',sans-serif">Nova Blast</div>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center">
+        <button id="nb-audio-btn" onclick="toggleNBAudio()" aria-label="Toggle gameplay sound" style="font-size:11px;font-weight:600;letter-spacing:0.8px;text-transform:uppercase;color:#fff;background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.35);padding:8px 14px;backdrop-filter:blur(4px);cursor:pointer;font-family:inherit;transition:background 0.15s;white-space:nowrap" onmouseover="this.style.background='rgba(255,255,255,0.25)'" onmouseout="this.style.background='rgba(255,255,255,0.15)'">sound off</button>
+        <a href="https://patelans000.github.io/novablast/" target="_blank" rel="noopener" style="font-size:13px;color:#fff;font-weight:600;background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.35);padding:8px 16px;backdrop-filter:blur(4px);white-space:nowrap;text-decoration:none">Play it yourself! ↗︎</a>
+      </div>
+    </div>
+  </div>
+  <div class="proj-detail-body">
+    <div class="proj-detail-sidebar">
+      <div class="proj-detail-sidebar-section">
+        <div class="proj-detail-sidebar-label">Contents</div>
+        <div class="proj-toc-list">
+          <a class="proj-toc-link" onclick="tocScrollTo('nb-overview')">Overview</a>
+          <a class="proj-toc-link" onclick="tocScrollTo('nb-concept')">Concept &amp; Ideation</a>
+          <a class="proj-toc-link" onclick="tocScrollTo('nb-wireframes')">Wireframes</a>
+          <a class="proj-toc-link" onclick="tocScrollTo('nb-logo')">Logo</a>
+          <a class="proj-toc-link" onclick="tocScrollTo('nb-character')">Character</a>
+          <a class="proj-toc-link" onclick="tocScrollTo('nb-assets')">Assets</a>
+          <a class="proj-toc-link" onclick="tocScrollTo('nb-live')">Play It</a>
+          <a class="proj-toc-link" onclick="tocScrollTo('nb-impact')">Key Takeaways</a>
+          <a class="proj-toc-link" onclick="tocScrollTo('nb-reflection')">Reflection</a>
+          <a class="proj-toc-link" onclick="tocScrollTo('nb-citations')">Citations</a>
+        </div>
+      </div>
+    </div>
+    <div class="proj-detail-content">
 
+      <!-- OVERVIEW -->
+      <div class="proj-detail-section" id="nb-overview">
+        <div class="proj-detail-section-label">Overview</div>
+        <div class="proj-detail-h2">From a Five-Day Challenge to a Full Game</div>
+        <p class="proj-detail-p">Nova Blast started as my project for Solo Studio. Our professors gave us a challenge called 5 in 5: complete five projects of our choosing in five days. I decided to make one big project out of five individual ones: ideation, logo, character, assets, and programming. I planned them as a pipeline, so the last day was about assembling everything into a complete, playable game, not a rough prototype. It had a title screen, a narrative intro with Nova, a classic arcade mode with lives and scoring, and a game over screen.</p>
+        <p class="proj-detail-p">For the final portfolio assignment in Solo Studio, I decided to expand Nova Blast. Because the branding, character, and assets already worked together, I could focus on expanding the game instead of rebuilding. The new version adds a mode select screen, a second objective-based mode with a timer and a win state, and a ship select screen.</p>
+      </div>
+
+      <!-- CONCEPT -->
+      <div class="proj-detail-section" id="nb-concept">
+        <div class="proj-detail-section-label">Concept &amp; Ideation</div>
+        <div class="proj-detail-h2">Finding the Game</div>
+        <p class="proj-detail-p">I started on Miro with sticky notes and wrote down every idea I could think of: dress-up games, cooking games, guitar rhythm games, creature-feeding pets, and shooters. I circled the ones I kept returning to and found the overlap in a cyber-aesthetic, candy-colored space shooter with a story.</p>
+        <p class="proj-detail-p">I also wrote a skills list (motion graphics, logo design, character illustration, narrative design, rapid prototyping) and a scope list: a simple desktop game, a few screens, no complicated mechanics. That kept the five-day version achievable and left room to expand later.</p>
+        <div class="proj-miro-wrap" style="margin-top:20px">
+          <iframe src="https://miro.com/app/live-embed/uXjVHsaSbjM=/?embedId=nova-blast-board" loading="lazy" allow="clipboard-write fullscreen" allowfullscreen title="Nova Blast ideation board on Miro"></iframe>
+        </div>
+        <p class="proj-img-caption">Miro board: concept ideation, moodboards, skills, and scope.</p>
+        <div class="proj-callout">I picked a shooter with a story over the other ideas because it let me use every skill on my list (logo, character, assets, UI) while keeping the mechanics simple enough for five days.</div>
+        <p class="proj-detail-p" style="margin-top:20px">I built separate moodboards for logos (Y2K lettering), assets (pixel UI and space sprites), and characters (chibi-style character sheets), and chose a palette of deep violet, pastel pink, peach, and mint. Pink and mint against dark violet stay readable on a dark space background and feel playful instead of grim.</p>
+      </div>
+
+      <!-- WIREFRAMES -->
+      <div class="proj-detail-section" id="nb-wireframes">
+        <div class="proj-detail-section-label">Wireframes</div>
+        <div class="proj-detail-h2">Planning the Screen Flow</div>
+        <p class="proj-detail-p">I kept the wireframes low-fidelity so I could get my ideas down quickly, keep the scope in view, and map how players would move through the original game. They also gave me a reference point as I created the visual assets, helping me keep the designs aligned with the planned screens.</p>
+        <div class="smt-lb-thumb" onclick="openLightbox('media/NovaBlast/Wireframes.webp')" style="margin-top:20px">
+          <img loading="lazy" src="media/NovaBlast/Wireframes.webp" alt="Early wireframes for the original Nova Blast screens">
+        </div>
+      </div>
+
+      <!-- LOGO -->
+      <div class="proj-detail-section" id="nb-logo">
+        <div class="proj-detail-section-label">Logo</div>
+        <div class="proj-detail-h2">Ten Sketches, One Logo</div>
+        <p class="proj-detail-p">I sketched ten directions for "Nova Blast!" with different letterforms, stars, swooshes, and orbit lines, then built the winner in Illustrator.</p>
+        <div class="smt-lb-thumb" onclick="openLightbox('media/NovaBlast/Logo Sketches.webp')" style="margin-top:20px">
+          <img loading="lazy" src="media/NovaBlast/Logo Sketches.webp" alt="Logo moodboard and ten Nova Blast logo sketches">
+        </div>
+        <p class="proj-img-caption">Logo moodboard and sketch exploration.</p>
+        <div class="smt-lb-thumb" onclick="openLightbox('media/NovaBlast/Final Logo.webp')" style="margin-top:20px">
+          <img loading="lazy" src="media/NovaBlast/Final Logo.webp" alt="Final Nova Blast logo">
+        </div>
+        <p class="proj-img-caption">Final Nova Blast logo.</p>
+        <div class="smt-lb-thumb" onclick="openLightbox('media/NovaBlast/Logo in context.webp')" style="margin-top:20px">
+          <img loading="lazy" src="media/NovaBlast/Logo in context.webp" alt="Nova Blast logo on the title screen">
+        </div>
+        <p class="proj-img-caption">The logo in the title-screen design.</p>
+      </div>
+
+      <!-- CHARACTER -->
+      <div class="proj-detail-section" id="nb-character">
+        <div class="proj-detail-section-label">Character</div>
+        <div class="proj-detail-h2">Bringing Nova to Life</div>
+        <p class="proj-detail-p">After rough sketching Nova, I used reference images from my moodboards and the project palette to guide her look. I then refined the sketches in Illustrator into her final character art and sprite for the narrative intro.</p>
+        <div class="proj-img-grid proj-img-grid-2" style="margin-top:20px">
+          <div class="smt-lb-thumb" onclick="openLightbox('media/NovaBlast/Progress Photo - Character.webp')">
+            <img loading="lazy" src="media/NovaBlast/Progress Photo - Character.webp" alt="Character design development in Illustrator">
+          </div>
+          <div class="smt-lb-thumb" onclick="openLightbox('media/NovaBlast/Character Sprite Final.webp')">
+            <img loading="lazy" src="media/NovaBlast/Character Sprite Final.webp" alt="Final Nova character sprite">
+          </div>
+        </div>
+        <p class="proj-img-caption">Character development and final Nova sprite.</p>
+        <div class="smt-lb-thumb" onclick="openLightbox('media/NovaBlast/Sprite in context.webp')" style="margin-top:20px">
+          <img loading="lazy" src="media/NovaBlast/Sprite in context.webp" alt="Nova appearing in the game's narrative screen">
+        </div>
+        <p class="proj-img-caption">Nova’s character sprite in the narrative screen.</p>
+      </div>
+
+      <!-- ASSETS -->
+      <div class="proj-detail-section" id="nb-assets">
+        <div class="proj-detail-section-label">Assets</div>
+        <div class="proj-detail-h2">Building a Cohesive Game World</div>
+        <p class="proj-detail-p">Reference materials from my moodboards and the color palette guided the sprite designs. I created the ships, enemies, interface buttons, and other game visuals in Illustrator to keep the assets cohesive with Nova’s world. I also sourced the space background from Magnific and recolored it to fit the palette. As I continued developing the game, I made additional sprites for Salvage Run, the new objective-based mode, so they could be implemented in its gameplay.</p>
+        <div class="proj-img-grid proj-img-grid-2" style="margin-top:20px">
+          <div class="smt-lb-thumb" onclick="openLightbox('media/NovaBlast/Original Final Sprites.webp')">
+            <img loading="lazy" src="media/NovaBlast/Original Final Sprites.webp" alt="Original Nova Blast game sprites, including buttons, enemies, and ship">
+          </div>
+          <div class="smt-lb-thumb" onclick="openLightbox('media/NovaBlast/new assets i added.webp')">
+            <img loading="lazy" src="media/NovaBlast/new assets i added.webp" alt="Additional Nova Blast assets, including mode buttons, ships, and health icon">
+          </div>
+        </div>
+        <p class="proj-img-caption">Original game sprites and additional assets for the expanded game.</p>
+      </div>
+
+      <!-- PLAY IT -->
+      <div class="proj-detail-section" id="nb-live">
+        <div class="proj-detail-section-label">Play It</div>
+        <div class="proj-detail-h2">Try Nova Blast</div>
+        <a href="https://patelans000.github.io/novablast/" target="_blank" rel="noopener" class="proj-pdf-link">Play the updated game in your browser! ↗</a>
+      </div>
+
+      <!-- KEY TAKEAWAYS -->
+      <div class="proj-detail-section" id="nb-impact">
+        <div class="proj-detail-section-label">Key Takeaways</div>
+        <div class="proj-detail-h2">Key Takeaways &amp; Impact</div>
+        <div class="proj-stats">
+          <div class="proj-stat a1">
+            <div class="proj-stat-num">A complete game in five days</div>
+            <div class="proj-stat-label">Connected ideation, branding, character, assets, and programming into a playable game, rather than a rough prototype.</div>
+          </div>
+          <div class="proj-stat a2">
+            <div class="proj-stat-num">Added Salvage Run</div>
+            <div class="proj-stat-label">Added an objective-based mode with a timer and win state, plus mode and ship selection.</div>
+          </div>
+          <div class="proj-stat a3">
+            <div class="proj-stat-num">Original logo and visual identity</div>
+            <div class="proj-stat-label">I created the original logo, character, color palette, and visual assets, giving Nova Blast its cohesive look.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- REFLECTION -->
+      <div class="proj-detail-section" id="nb-reflection">
+        <div class="proj-detail-section-label">Reflection</div>
+        <div class="proj-detail-h2">A Foundation to Build On</div>
+        <p class="proj-detail-p">The five-day challenge pushed me to plan each project as a step in one pipeline, from ideation and logo through character, assets, and programming. I was proud of how complete the game felt by the end, especially within such a short timeframe, and I enjoyed seeing the pieces come together into something playable.</p>
+        <p class="proj-detail-p">For the final portfolio assignment, I had around a week to continue development. The original logo, visual identity, and core assets I had created gave me a solid foundation, so I could focus on adding Salvage Run and its supporting sprites, along with mode and ship selection, instead of starting from scratch.</p>
+      </div>
+
+      <!-- CITATIONS -->
+      <div class="proj-detail-section" id="nb-citations">
+        <div class="proj-detail-section-label">Citations</div>
+        <ul style="margin:12px 0 0 0;list-style:none;padding:0;display:flex;flex-direction:column;gap:8px">
+          <li style="font-size:13px;line-height:1.6;color:#555">Radar - Lil Hero: <a href="https://www.youtube.com/watch?v=K2MIvqTxK94" target="_blank" rel="noopener noreferrer" style="color:var(--muted);text-decoration:underline;text-underline-offset:2px">YouTube</a></li>
+          <li style="font-size:13px;line-height:1.6;color:#555">Gun Show - Lil Hero: <a href="https://music.apple.com/us/song/gun-show/1700326041" target="_blank" rel="noopener noreferrer" style="color:var(--muted);text-decoration:underline;text-underline-offset:2px">Apple Music</a></li>
+          <li style="font-size:13px;line-height:1.6;color:#555">Gymnastics - Cece Natalie: <a href="https://www.youtube.com/watch?v=5caUtGCvsOs" target="_blank" rel="noopener noreferrer" style="color:var(--muted);text-decoration:underline;text-underline-offset:2px">YouTube</a></li>
+          <li style="font-size:13px;line-height:1.6;color:#555">Text Blip - JFLHV: <a href="https://www.youtube.com/@JFLHV" target="_blank" rel="noopener noreferrer" style="color:var(--muted);text-decoration:underline;text-underline-offset:2px">YouTube</a></li>
+          <li style="font-size:13px;line-height:1.6;color:#555">Flux Demo font: <a href="https://www.1001fonts.com/fluxdemo-font.html" target="_blank" rel="noopener noreferrer" style="color:var(--muted);text-decoration:underline;text-underline-offset:2px">1001 Fonts</a></li>
+          <li style="font-size:13px;line-height:1.6;color:#555">Space background - Magnific: <a href="https://www.magnific.com/free-vector/outer-space-background-with-planets-stars_36102448.htm" target="_blank" rel="noopener noreferrer" style="color:var(--muted);text-decoration:underline;text-underline-offset:2px">Magnific</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</div>
 <!-- DISCOTYPE -->
 <div class="proj-detail-page" id="proj-discotype">
   <div class="proj-detail-nav">
@@ -6465,7 +6675,7 @@ audio{accent-color:#1A1A1A}
   </div>
   <div class="footer-copy">
     <div>© 2026 Anshu Patel</div>
-    <div class="footer-updated">Last updated August 2026</div>
+    <div class="footer-updated">Last updated December 2026</div>
   </div>
 </footer>
 
@@ -6847,6 +7057,19 @@ function showProject(slug) {
       document.querySelectorAll('#proj-lhr-recruitment video[autoplay]').forEach(function(v) { v.preload = 'auto'; v.currentTime = 0; v.muted = true; v.play().catch(function(){}); });
     }, 100);
   }
+  if (slug === 'nova-blast') {
+    _navTimeout(function() {
+      var v = document.getElementById('nb-hero-video');
+      var btn = document.getElementById('nb-audio-btn');
+      if (v) {
+        v.preload = 'auto';
+        v.currentTime = 0;
+        v.muted = false;
+        v.play().catch(function() { v.muted = true; if (btn) btn.textContent = 'sound off'; });
+        if (btn) btn.textContent = 'sound on';
+      }
+    }, 50);
+  }
   if (slug === 'discotype') {
     _navTimeout(function() {
       var v = document.getElementById('dt-hero-video');
@@ -6913,6 +7136,14 @@ function toggleDTAudio() {
   var video = document.getElementById('dt-hero-video');
   var btn = document.getElementById('dt-audio-btn');
   if (!video) return;
+  video.muted = !video.muted;
+  btn.textContent = video.muted ? 'sound off' : 'sound on';
+}
+
+function toggleNBAudio() {
+  var video = document.getElementById('nb-hero-video');
+  var btn = document.getElementById('nb-audio-btn');
+  if (!video || !btn) return;
   video.muted = !video.muted;
   btn.textContent = video.muted ? 'sound off' : 'sound on';
 }
@@ -7510,6 +7741,7 @@ var projMeta = {
   'merchandise':     {title:'Merchandise',               cat:'graphic', catLabel:'2D & Graphic Design', sub:'Merch Design',     accent:'accent-graphic'},
   'posters':         {title:'Posters',                   cat:'graphic', catLabel:'2D & Graphic Design', sub:'Poster Design',    accent:'accent-graphic'},
   // -- UX (all 7 from page-ux grid) --
+  'nova-blast':          {title:'Nova Blast', cat:'ux', catLabel:'UX/UI & Game Design', sub:'Game Design', accent:'accent-ux'},
   'janmar-website-redesign':{title:'JanMar Agency Website Redesign', cat:'ux', catLabel:'UX/UI & Game Design', sub:'Web Redesign', accent:'accent-ux'},
   'lhr-website-redesign':{title:'Longhorn Racing Website Redesign', cat:'ux', catLabel:'UX/UI & Game Design', sub:'Web Redesign', accent:'accent-ux'},
   'discotype':           {title:'DiscoType!',             cat:'ux', catLabel:'UX/UI & Game Design', sub:'Interaction Design', accent:'accent-ux'},
